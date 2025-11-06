@@ -5,8 +5,12 @@ console.log(myGundam[4]);
 //The numbers that had to be passed were 0-3 because arrays start at 0 onward.
 
 function iterate(myGundam){
-    for (let i = 0; i < array.length, i++){
+    for (let i = 0; i < myGundam.length; i++) { 
         console.log(`myGundam[${i}]: ${myGundam[i]}`);
-    }
-    
+    } 
+    return myGundam;
 }
+
+console.log(`myGundam Elements`);
+iterate(myGundam);
+
